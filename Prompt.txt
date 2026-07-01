@@ -1,0 +1,16 @@
+Đóng vai trò là một Senior Backend Developer. Dựa vào tài liệu đặc tả SRS của hệ thống eKYC ABC Bank, hãy sinh mã nguồn API bằng Java Spring Boot cho chức năng "Đăng ký mở tài khoản cơ bản".
+
+Yêu cầu nghiệp vụ:
+- Input (Request): fullName, phone, email, citizenId (Số CCCD).
+- Output (Response): accountId, accountNumber, status (PENDING/ACTIVE).
+
+Yêu cầu kỹ thuật:
+1. Cấu trúc dự án: Sinh đầy đủ các class theo chuẩn MVC bao gồm: Entity, DTO (Request và Response), Repository, Service (Interface & Implementation), Controller.
+2. Chất lượng Code:
+   - Phải có JavaDoc giải thích rõ chức năng của các class và method.
+   - Comment chi tiết bằng tiếng Việt trong các đoạn logic xử lý nghiệp vụ.
+3. Data Validation: 
+   - Sử dụng Bean Validation để kiểm tra dữ liệu đầu vào.
+   - Thêm @NotBlank, @Email cho các trường tương ứng.
+   - Cần có custom validation bằng regex cho định dạng citizenId (phải đúng 12 số).
+4. Bonus: Cung cấp sơ đồ kiến trúc hệ thống dạng Mermaid mô tả luồng đi từ Client -> Controller -> Service -> Database.
